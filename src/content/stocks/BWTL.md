@@ -3,7 +3,7 @@ ticker: "BWTL"
 company: "Bowlin Travel Centers, Inc."
 headline: "Bowlin Travel Centers sells fudge, fireworks, and a peek at The Thing"
 kicker: "A tiny public company that owns one of Arizona's most famous roadside mysteries"
-summary: "Bowlin Travel Centers runs ten travel centers along lonely stretches of interstate in New Mexico and Arizona, selling gas, Dairy Queen, and Southwestern souvenirs. One of its stops is The Thing, the Arizona roadside attraction that has been asking drivers \"What is it?\" on billboards for decades."
+summary: "Bowlin Travel Centers runs a string of travel centers along lonely stretches of interstate in New Mexico and Arizona, selling gas, Dairy Queen, and Southwestern souvenirs. One of its stops is The Thing, the Arizona roadside attraction that has been asking drivers \"What is it?\" on billboards for decades."
 category: "Odd Jobs"
 weirdFactor: 8
 marketCap: ""
@@ -15,7 +15,9 @@ featured: true
 If you've driven Interstate 10 across southern Arizona, you've seen the billboards. Hundreds of them, all asking the same question: The Thing, what is it? The company behind those billboards is publicly traded. Bowlin Travel Centers, based in Albuquerque, New Mexico, trades on the OTC Pink market under the ticker BWTL.
 
 <h2>Gas, Dairy Queen, and a lot of souvenirs</h2>
-Bowlin runs ten travel centers and five restaurants along highways in New Mexico and Arizona, in spots where, as the company puts it, there are generally few gas stations, convenience stores, or restaurants. Eight of the stops sell fuel, and the restaurants are Dairy Queens. Every store carries Southwestern merchandise for road-trippers. The Akela Flats store near Deming is known for its fudge, and the Bluewater Outpost near Grants sells fireworks all year long.
+Bowlin's travel centers sit along highways in New Mexico and Arizona, in spots where, as the company puts it, there are generally few gas stations, convenience stores, or restaurants. Its July 31, 2026 quarterly report listed ten travel centers and five Dairy Queen restaurants, with fuel at eight of the stops. That same report also said the Picacho Peak Dairy Queen, about 45 miles west of Tucson, closed for good on May 31, 2026, after the company couldn't agree on a new land lease.
+
+Every store carries Southwestern merchandise for road-trippers. The Akela Flats store near Deming is known for its fudge, and the Bluewater Outpost near Grants sells fireworks all year long.
 
 The company says it has been serving travelers in the Southwest since the year New Mexico became a state, back when customers showed up on foot, on horseback, and in wagons.
 
@@ -31,3 +33,11 @@ This is a fun profile, not investment advice.
 
 
 Source: [Bowlin Travel Centers quarterly report via OTC Markets](https://www.otcmarkets.com/file/company/financial-report/593082/content)
+
+Source: [Bowlin Travel Centers annual report via OTC Markets](https://www.otcmarkets.com/file/company/financial-report/555714/content)
+
+Source: [Bowlin Travel Centers](https://www.bowlintc.com/)
+
+Source: [Bowlin's The Thing](https://www.bowlinsthething.com/)
+
+Source: [Roadside America](https://www.roadsideamerica.com/story/2023)
