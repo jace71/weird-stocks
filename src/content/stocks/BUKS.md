@@ -9,7 +9,7 @@ weirdFactor: 8
 marketCap: ""
 exchange: "OTCQX"
 publishDate: 2026-11-25
-featured: true
+featured: false
 ---
 
 Most companies pick a lane. Butler National Corporation, based in New Century, Kansas, picked two lanes that never cross. One half of the company modifies airplanes. The other half manages a casino. It trades on the OTCQX market under the ticker BUKS.
