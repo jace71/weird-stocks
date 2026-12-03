@@ -9,7 +9,7 @@ weirdFactor: 8
 marketCap: ""
 exchange: "OTC Pink"
 publishDate: 2026-11-29
-featured: true
+featured: false
 ---
 
 If you've driven Interstate 10 across southern Arizona, you've seen the billboards. Hundreds of them, all asking the same question: The Thing, what is it? The company behind those billboards is publicly traded. Bowlin Travel Centers, based in Albuquerque, New Mexico, trades on the OTC Pink market under the ticker BWTL.
