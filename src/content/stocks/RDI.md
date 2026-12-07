@@ -9,7 +9,7 @@ weirdFactor: 7
 marketCap: ""
 exchange: "NASDAQ"
 publishDate: 2026-12-02
-featured: true
+featured: false
 ---
 
 Every Monopoly player knows the Reading Railroad. Fewer people know it is still a public company. It just doesn't run trains anymore. Reading International, Inc. trades on Nasdaq under the ticker RDI, and these days it sells movie tickets and popcorn, not train fares.
