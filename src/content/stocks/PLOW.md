@@ -9,7 +9,7 @@ weirdFactor: 6
 marketCap: ""
 exchange: "NYSE"
 publishDate: 2026-12-06
-featured: true
+featured: false
 ---
 
 Some tickers make you squint. This one doesn't. Douglas Dynamics makes snowplows, and its stock trades on the New York Stock Exchange as PLOW.
