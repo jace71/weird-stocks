@@ -9,7 +9,7 @@ weirdFactor: 7
 marketCap: ""
 exchange: "NASDAQ"
 publishDate: 2026-12-09
-featured: true
+featured: false
 ---
 
 Most retailers that close every store are gone for good. J.W. Mays closed every store and then just kept going. It still trades on Nasdaq as MAYS. It just collects rent now instead of ringing up sales.
