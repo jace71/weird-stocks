@@ -9,7 +9,7 @@ weirdFactor: 6
 marketCap: ""
 exchange: "NYSE American"
 publishDate: 2026-12-13
-featured: true
+featured: false
 ---
 
 If you grew up on cartoons, "Acme" sounds like a made-up company that sells rocket skates and giant magnets. But there's a real Acme on the stock market, and its big thing is a lot less explosive: scissors. Acme United trades on NYSE American as ACU.
