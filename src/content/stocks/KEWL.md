@@ -9,7 +9,7 @@ weirdFactor: 7
 marketCap: ""
 exchange: "OTC Pink"
 publishDate: 2026-12-16
-featured: true
+featured: false
 ---
 
 Some tickers are clever. Some are just cool. And one is literally KEWL. It belongs to Keweenaw Land Association, a tiny company in Michigan's Upper Peninsula whose story starts with a canal, a promise from Congress, and a whole lot of land.
