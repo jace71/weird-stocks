@@ -9,7 +9,7 @@ weirdFactor: 7
 marketCap: ""
 exchange: "NYSE"
 publishDate: 2026-12-20
-featured: true
+featured: false
 ---
 
 The name sounds like a fruit company. Maui Land & Pineapple Company still has "Pineapple" right in the middle, and it trades on the New York Stock Exchange as MLP. The odd part is that the company stopped growing pineapples years ago.
