@@ -9,7 +9,7 @@ weirdFactor: 9
 marketCap: ""
 exchange: "NYSE"
 publishDate: 2026-12-23
-featured: true
+featured: false
 ---
 
 If you have ever used a Presto pressure cooker or a FryDaddy deep fryer, you already know one side of National Presto Industries. The other side is a little harder to picture on a kitchen counter: 40mm military ammunition, energetic ordnance, and artillery fuzes. All of it lives inside one NYSE-listed company based in Eau Claire, Wisconsin, trading under the ticker NPK.
